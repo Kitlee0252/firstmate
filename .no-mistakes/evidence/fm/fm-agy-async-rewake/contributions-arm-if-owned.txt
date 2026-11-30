@@ -1,0 +1,20 @@
+== BASE d03dcbc1 (/tmp/fm-contrib-drive.AIht/basebin) ==
+registered: state/contributions.check.sh
+  arm exit=0
+all owned contributions final (merged+closed):          check=ARMED
+registered: state/contributions.check.sh
+  arm exit=0
+one open contribution added:                            check=ARMED
+registered: state/contributions.check.sh
+  arm exit=0
+open contribution now merged (all final again):         check=ARMED
+== CHANGE 6e20db0d ({run-worktree}/bin) ==
+unregistered: state/contributions.check.sh
+  arm exit=0
+all owned contributions final (merged+closed):          check=absent
+registered: state/contributions.check.sh
+  arm exit=0
+one open contribution added:                            check=ARMED
+unregistered: state/contributions.check.sh
+  arm exit=0
+open contribution now merged (all final again):         check=absent

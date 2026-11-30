@@ -1,0 +1,3 @@
+ok - bootstrap arms open contributions and retires the check after all contributions are final
+ok - bootstrap keeps the contributions check until owed hold settlements are applied
+ok - a declared release waits while the home is away and applies on the next attended poll

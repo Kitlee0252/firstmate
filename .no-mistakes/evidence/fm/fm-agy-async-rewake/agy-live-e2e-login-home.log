@@ -1,0 +1,2 @@
+not ok - agy 1.5.20 SessionStart did not acquire the isolated home lock
+exit=1

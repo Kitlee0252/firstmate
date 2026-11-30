@@ -1,0 +1,15 @@
+seen FMAGYFIRST idle after 2s
+rewaker alive: yes pid=50892 39704 8b1f2e75-2357-437a-838c-1f769380ce00
+seen FMAGYAGAIN idle after 6s
+typed message answered in 5s while monitoring
+seen FMAGYWOKE idle after 38s
+wake-queue size:        0
+after 102s: state=. .. .agy-park-owner .agy-rewake-channel .agy-rewake-output.Bdv3Jg .agy-rewake.log .agy-rewake.pid .hb-surfaced-live-task .heartbeat-streak .inactive-outcome-reconcile .last-check .last-heartbeat .last-watcher-beat .live-task.open-decisions-cursor .lock .secondmate-liveness-tick .seen-live-task_status .session-start-agents-baseline .session-start-complete .startup-network.delivered .startup-network.report .startup-network.status .startup-network.timings .status-presentation-cursor .supervision-host .supervision-host-arm.PLhgZ1 .supervision-host.log .trace-context-effective .wake-queue .wake-queue.seq .watch-arm-output.in216C .watch-cycle-exits.log .watch-deliveries.log .watch.lock .watch.lock.owner.A563vL .watcher-down home-summary.json live-task.meta live-task.status terminal-outcomes 
+2026-11-30T22:31:45 registered local wake channel
+2026-11-30T22:31:49 run: started pid=50892 lock_pid=39704
+2026-11-30T22:32:18 run: delivered wake pid=50892
+/private/tmp/fm-agy-int.YM60/home/bin/fm-agy-rewake.sh: line 187: /private/tmp/fm-agy-int.YM60/home/state/.agy-rewake.pid: No such file or directory
+2026-11-30T22:32:54 run: started pid=61189 lock_pid=39704
+host record: 
+no stand-down
+lockpid=39704

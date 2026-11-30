@@ -1,0 +1,2 @@
+not ok - agy 1.5.20 could not authenticate; use FM_AGY_LIVE_USE_LOGIN_HOME=1 with an existing login
+exit=1
