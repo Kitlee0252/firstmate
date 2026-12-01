@@ -1,0 +1,35 @@
+== lab home: /var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T//fm-lab.EcZiXi (config: agy-async )
+== 1. owner session (process named agy) takes the lock and registers the wake channel
+lock acquired: harness pid 84495
+lock_rc=0
+agy rewake: registered - end your turn now; supervision continues in the background
+reg_rc=0
+state/.lock = 84495  (agy owner pid 84495)
+channel mode: 600  keys: conversation lock_pid address token exe delegate_secret 
+delegate_secret length: 64
+== 2. registration rotates the secret
+attacker-discoverable: owner pid=84495 identity=Tue Dec  1 08:14:19 2026     /var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T//fm-lab.EcZiXi/fakebin/agy -c cd '{run-worktree}'; bin/fm-lock.sh > '/var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T//fm-lab.EcZiXi/lock.out' 2>&1; echo lock_rc=$? >> '/var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T//fm-lab.EcZiXi/lock.out';\012  ANTIGRAVITY_CONVERSATION_ID=conv1 ANTIGRAVITY_LS_ADDRESS=127.0.0.1:9 ANTIGRAVITY_CSRF_TOKEN=tok ANTIGRAVITY_AGENTAPI_EXE=/usr/bin/true bin/fm-agy-rewake.sh register > '/var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T//fm-lab.EcZiXi/reg.out' 2>&1; echo reg_rc=$? >> '/var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T//fm-lab.EcZiXi/reg.out';\012  sleep 300
+== 3. forged worker: discoverable pid+identity, no secret
+-- no secret:
+   supervision-host stood down: this session does not own supervision
+== 4. forged worker: secret preset in environment
+-- env FM_AGY_DELEGATE_SECRET:
+   supervision-host stood down: this session does not own supervision
+== 5. forged worker: wrong secret on fd 8
+-- wrong secret:
+   supervision-host stood down: this session does not own supervision
+== 6. forged worker running fm-lock.sh (session-lock claim) with forged owner env
+   error: another live firstmate session holds the lock (pid 84495); operate read-only until resolved
+   fm-lock rc=1
+== 7. legitimate rewaker hand-off: secret on fd 8 (what fm-agy-rewake.sh run does)
+-- correct secret:
+   watcher: FAILED - refusing to arm from a disposable validation checkout: {run-worktree}/bin
+   host record present after: no
+~/.no-mistakes/evidence/01M8RAGTMSC2MKCYASYDKJFSYJ/live-delegate-driver.sh: line 60: 84495 Terminated: 15          "$LAB/fakebin/agy" -c "cd '$WT'; bin/fm-lock.sh > '$LAB/lock.out' 2>&1; echo lock_rc=\$? >> '$LAB/lock.out';
+  ANTIGRAVITY_CONVERSATION_ID=conv1 ANTIGRAVITY_LS_ADDRESS=127.0.0.1:9 ANTIGRAVITY_CSRF_TOKEN=tok ANTIGRAVITY_AGENTAPI_EXE=/usr/bin/true bin/fm-agy-rewake.sh register > '$LAB/reg.out' 2>&1; echo reg_rc=\$? >> '$LAB/reg.out';
+  sleep 300"
+== 8. same correct secret but config/agy-async removed
+-- correct secret, no agy-async:
+   supervision-host stood down: this session does not own supervision
+== teardown
+lab removed: yes
