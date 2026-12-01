@@ -1,0 +1,25 @@
+=== [BASE 8bfcc883 (before fix)] bin=/tmp/fm-base.4FvsN8/bin
+-- step1: one open PR (pending#3) -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step2: PR observed merged, plus merged#1 and closed#2 (all final) -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step3: new open PR (fresh#4) appears -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step4: adversarial: the record of open PR carries an error (unmeasured) while others final -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step5: empty home -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+lab removed: yes
+
+=== [TARGET 2f14836f (after fix)] bin={run-worktree}/bin
+-- step1: one open PR (pending#3) -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step2: PR observed merged, plus merged#1 and closed#2 (all final) -> bootstrap
+  state/: 
+-- step3: new open PR (fresh#4) appears -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step4: adversarial: the record of open PR carries an error (unmeasured) while others final -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+-- step5: empty home -> bootstrap
+  state/: contributions.check-trust contributions.check.sh 
+lab removed: yes
