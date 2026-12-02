@@ -1,0 +1,5 @@
+not ok - agy should start when only the rendered screen shows the busy footer
+warning: /private/var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T/fm-spawn-orca-worktree.mCLdmI/agy-screen/home/data/agy-screen/launch-brief.md records no ship branch; defaulting to legacy branch fm/agy-screen
+warning: /private/var/folders/ry/clndvdcd1y70mv1jcwdnyzs00000gn/T/fm-spawn-orca-worktree.mCLdmI/agy-screen/home/data/agy-screen/launch-brief.md records no delivery contract line (scaffolded before ship briefs recorded one); launching on the explicit --mode no-mistakes - confirm its definition of done matches
+error: agy did not start processing its brief in the pre-trusted worktree in window term-1; inspect window term-1
+classifier: unknown agy-regex: expected exit 0, got 1
